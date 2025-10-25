@@ -1,0 +1,89 @@
+.activity-feed {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  font-family: "Segoe UI", sans-serif;
+  transition: all 0.2s ease-in-out;
+}
+
+.activity-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.activity-header h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.activity-header p {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.activity-icon {
+  color: #2563eb;
+  font-size: 1.4rem;
+}
+
+/* Bar Chart Section */
+.bar-chart {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  height: 120px;
+  margin-top: 10px;
+}
+
+.bar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+}
+
+.bar {
+  width: 12px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #3b82f6, #2563eb);
+  transition: height 0.3s ease;
+  animation: grow 0.8s ease forwards;
+}
+
+.bar:hover {
+  background: linear-gradient(180deg, #2563eb, #1d4ed8);
+  transform: scaleY(1.05);
+}
+
+@keyframes grow {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--height);
+  }
+}
+
+.day-label {
+  font-size: 0.75rem;
+  color: #475569;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .bar-chart {
+    gap: 6px;
+  }
+  .bar {
+    width: 10px;
+  }
+  .day-label {
+    font-size: 0.7rem;
+  }
+}

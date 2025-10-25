@@ -1,0 +1,76 @@
+.health-cards-container {
+  margin-top: 20px;
+}
+
+.section-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2b2b2b;
+  margin-bottom: 12px;
+}
+
+.health-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.health-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.health-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+.card-content h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e1e1e;
+  margin-bottom: 6px;
+}
+
+.card-content p {
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Status text colors */
+.status-text.good {
+  color: #16a34a;
+}
+
+.status-text.warning {
+  color: #eab308;
+}
+
+.status-text.critical {
+  color: #dc2626;
+}
+
+/* Optional color backgrounds based on item.color */
+.health-card.blue {
+  background: linear-gradient(135deg, #e0f2ff, #f5fbff);
+}
+
+.health-card.green {
+  background: linear-gradient(135deg, #e8fce7, #f7fff5);
+}
+
+.health-card.red {
+  background: linear-gradient(135deg, #ffeaea, #fff5f5);
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .health-cards {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+}
